@@ -29,4 +29,4 @@ Welcome to the ZOGG wiki!
 - Detect commas in grades
 - Count grades set and grades remaining, show everyone graded
 
-ProgressSoFar
+[Porgress So Far](https://github.com/marcyves/ZOGG/wiki/Progress-So-Far)
