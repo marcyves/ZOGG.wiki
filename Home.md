@@ -1,5 +1,10 @@
-Welcome to the ZOGG wiki!
+# Welcome to the ZOGG wiki!
 
+ZOGG is a web application you can use in order to grade students working in groups. It solves the problem of tracking who is in which group during different classes and them giving each ine their correct grade.
+
+Tired of Excel ?
+
+Give it a try, install it, fork the project or check the demo: [http://zogg.xdm-consulting.fr](http://zogg.xdm-consulting.fr) 
 ## To do
 
 ### Future
